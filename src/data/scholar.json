@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-23T09:57:01.456Z",
+  "updatedAt": "2026-11-29T17:25:28.461Z",
   "metrics": {
-    "citations": 131,
+    "citations": 134,
     "hIndex": 6,
     "i10Index": 3
   },
@@ -28,7 +28,7 @@
     },
     {
       "year": 2026,
-      "citations": 28
+      "citations": 31
     }
   ],
   "publications": [
@@ -44,7 +44,7 @@
     {
       "year": 2021,
       "type": "Journal",
-      "citations": 23,
+      "citations": 24,
       "title": "Analisis Perbandingan Algoritma Convolutional Neural Network Dan Algoritma Multi-Layer Perceptron Neural Dalam Klasifikasi Citra Sampah",
       "authors": "KL Kohsasih, T FAHRIYANI, MDA Rizky, V Wijaya, R Rosnelly",
       "venue": "Jurnal TIMES 10 (2), 22-28",
@@ -98,7 +98,7 @@
     {
       "year": 2025,
       "type": "Journal",
-      "citations": 3,
+      "citations": 4,
       "title": "Enhancing Early Heart Disease Detection Through Comparative Analysis of Random Forest, Decision Tree, and K-NN Models",
       "authors": "KL Kohsasih, DS Sunario, A Alvin, F Laurendio",
       "venue": "IT Journal Research and Development 10 (2), 66-77",
@@ -114,6 +114,15 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:Tyk-4Ss8FVUC"
     },
     {
+      "year": 2026,
+      "type": "Journal",
+      "citations": 2,
+      "title": "A comparative MRI-based study of ResNet-152 and novel deep learning approaches for early Alzheimer’s disease classification",
+      "authors": "KL Kohsasih, O Pribadi, A Andy, DS Sunario",
+      "venue": "TELKOMNIKA (Telecommunication Computing Electronics and Control) 24 (2), 536-548",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:ULOm3_A8WrAC"
+    },
+    {
       "year": 2025,
       "type": "Journal",
       "citations": 2,
@@ -121,15 +130,6 @@
       "authors": "R Robet, KL Kohsasih, J Darwin",
       "venue": "TAMIKA: Jurnal Tugas Akhir Manajemen Informatika & Komputerisasi Akuntansi 5 …",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:KlAtU1dfN6UC"
-    },
-    {
-      "year": 2026,
-      "type": "Journal",
-      "citations": 1,
-      "title": "A comparative MRI-based study of ResNet-152 and novel deep learning approaches for early Alzheimer’s disease classification",
-      "authors": "KL Kohsasih, O Pribadi, A Andy, DS Sunario",
-      "venue": "TELKOMNIKA (Telecommunication Computing Electronics and Control) 24 (2), 536-548",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:ULOm3_A8WrAC"
     },
     {
       "year": 2025,
@@ -148,6 +148,24 @@
       "authors": "KL Kohsasih",
       "venue": "TAMIKA: Jurnal Tugas Akhir Manajemen Informatika & Komputerisasi Akuntansi 4 …",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:hqOjcs7Dif8C"
+    },
+    {
+      "year": 2026,
+      "type": "Journal",
+      "citations": 0,
+      "title": "Comparative Analysis of Machine Learning Algorithms with SMOTE for Predicting Hantavirus Clinical Outcomes",
+      "authors": "KL Kohsasih, CN Lim, S Go, W Phandriano",
+      "venue": "Jurnal Armada Informatika 10 (2), 11-18",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:qxL8FJ1GzNcC"
+    },
+    {
+      "year": 2026,
+      "type": "Journal",
+      "citations": 0,
+      "title": "Buku Ajar Pengantar Teknologi Informasi",
+      "authors": "GF Adnyana, YB Fitriana, W Sujatmiko, KL Kohsasih",
+      "venue": "PT. Sonpedia Publishing Indonesia",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:M3ejUd6NZC8C"
     },
     {
       "year": 2026,
