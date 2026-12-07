@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T10:45:26.007Z",
+  "updatedAt": "2026-12-07T10:41:10.299Z",
   "metrics": {
     "citations": 134,
     "hIndex": 6,
@@ -166,6 +166,15 @@
       "authors": "GF Adnyana, YB Fitriana, W Sujatmiko, KL Kohsasih",
       "venue": "PT. Sonpedia Publishing Indonesia",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:M3ejUd6NZC8C"
+    },
+    {
+      "year": 2026,
+      "type": "Conference",
+      "citations": 0,
+      "title": "A Generalized Hybrid Intrusion Detection Framework Using Multi-Dataset Learning and BiLSTM-XGBoost Ensemble",
+      "authors": "KL Kohsasih, P Amalia, A Jinan, P Octaviandy, RR Ali",
+      "venue": "2026 Eleventh International Conference on Informatics and Computing (ICIC), 1-6",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:aqlVkmm33-oC"
     },
     {
       "year": 2026,
