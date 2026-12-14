@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T10:41:10.299Z",
+  "updatedAt": "2026-12-14T16:31:34.777Z",
   "metrics": {
-    "citations": 134,
+    "citations": 137,
     "hIndex": 6,
     "i10Index": 3
   },
@@ -28,7 +28,7 @@
     },
     {
       "year": 2026,
-      "citations": 31
+      "citations": 34
     }
   ],
   "publications": [
@@ -105,6 +105,15 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:kNdYIx-mwKoC"
     },
     {
+      "year": 2026,
+      "type": "Journal",
+      "citations": 3,
+      "title": "A comparative MRI-based study of ResNet-152 and novel deep learning approaches for early Alzheimer’s disease classification",
+      "authors": "KL Kohsasih, O Pribadi, A Andy, DS Sunario",
+      "venue": "TELKOMNIKA (Telecommunication Computing Electronics and Control) 24 (2), 536-548",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:ULOm3_A8WrAC"
+    },
+    {
       "year": 2022,
       "type": "Journal",
       "citations": 3,
@@ -114,15 +123,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:Tyk-4Ss8FVUC"
     },
     {
-      "year": 2026,
-      "type": "Journal",
-      "citations": 2,
-      "title": "A comparative MRI-based study of ResNet-152 and novel deep learning approaches for early Alzheimer’s disease classification",
-      "authors": "KL Kohsasih, O Pribadi, A Andy, DS Sunario",
-      "venue": "TELKOMNIKA (Telecommunication Computing Electronics and Control) 24 (2), 536-548",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:ULOm3_A8WrAC"
-    },
-    {
       "year": 2025,
       "type": "Journal",
       "citations": 2,
@@ -130,6 +130,15 @@
       "authors": "R Robet, KL Kohsasih, J Darwin",
       "venue": "TAMIKA: Jurnal Tugas Akhir Manajemen Informatika & Komputerisasi Akuntansi 5 …",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:KlAtU1dfN6UC"
+    },
+    {
+      "year": 2025,
+      "type": "Other",
+      "citations": 2,
+      "title": "Revisiting SMOTE in Balanced Medical Data: A Comparative Evaluation of SVM, Random Forest, and KNN",
+      "authors": "KL Kohsasih, J Joni, H Herman, P Octaviandy",
+      "venue": "Building of Informatics, Technology and Science (BITS) 7 (3), 1753-1760",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:Zph67rFs4hoC"
     },
     {
       "year": 2025,
@@ -202,15 +211,6 @@
       "authors": "C Chandra, R Robet, KL Kohsasih",
       "venue": "Journal of Artificial Intelligence and Engineering Application 5 (1), 533-538",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:3fE2CSJIrl8C"
-    },
-    {
-      "year": 2025,
-      "type": "Other",
-      "citations": 0,
-      "title": "Revisiting SMOTE in Balanced Medical Data: A Comparative Evaluation of SVM, Random Forest, and KNN",
-      "authors": "KL Kohsasih, J Joni, H Herman, P Octaviandy",
-      "venue": "Building of Informatics, Technology and Science (BITS) 7 (3), 1753-1760",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:Zph67rFs4hoC"
     },
     {
       "year": 2023,
