@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T16:31:34.777Z",
+  "updatedAt": "2026-12-21T08:01:18.178Z",
   "metrics": {
-    "citations": 137,
+    "citations": 138,
     "hIndex": 6,
     "i10Index": 3
   },
@@ -16,7 +16,7 @@
     },
     {
       "year": 2023,
-      "citations": 27
+      "citations": 28
     },
     {
       "year": 2024,
@@ -44,7 +44,7 @@
     {
       "year": 2021,
       "type": "Journal",
-      "citations": 24,
+      "citations": 25,
       "title": "Analisis Perbandingan Algoritma Convolutional Neural Network Dan Algoritma Multi-Layer Perceptron Neural Dalam Klasifikasi Citra Sampah",
       "authors": "KL Kohsasih, T FAHRIYANI, MDA Rizky, V Wijaya, R Rosnelly",
       "venue": "Jurnal TIMES 10 (2), 22-28",
