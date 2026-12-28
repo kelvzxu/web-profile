@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T08:01:18.178Z",
+  "updatedAt": "2026-12-28T08:58:19.724Z",
   "metrics": {
-    "citations": 138,
+    "citations": 139,
     "hIndex": 6,
     "i10Index": 3
   },
@@ -28,7 +28,7 @@
     },
     {
       "year": 2026,
-      "citations": 34
+      "citations": 35
     }
   ],
   "publications": [
@@ -70,6 +70,15 @@
     },
     {
       "year": 2025,
+      "type": "Book",
+      "citations": 6,
+      "title": "Buku ajar pengantar ilmu komputer",
+      "authors": "LA Supriyono, C Carudin, HASA Nugroho, J Budiasto, I Zulfa, ...",
+      "venue": "PT. Green Pustaka Indonesia",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:roLk4NBRz8UC"
+    },
+    {
+      "year": 2025,
       "type": "Journal",
       "citations": 6,
       "title": "Hybrid Deep Fixed K-Means (HDF-KMeans)",
@@ -85,15 +94,6 @@
       "authors": "KL Kohsasih, M Zarlis, BH Hayadi",
       "venue": "2022 IEEE International Conference of Computer Science and Information …",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:YsMSGLbcyi4C"
-    },
-    {
-      "year": 2025,
-      "type": "Book",
-      "citations": 5,
-      "title": "Buku ajar pengantar ilmu komputer",
-      "authors": "LA Supriyono, C Carudin, HASA Nugroho, J Budiasto, I Zulfa, ...",
-      "venue": "PT. Green Pustaka Indonesia",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NxJb3rEAAAAJ&pagesize=100&citation_for_view=NxJb3rEAAAAJ:roLk4NBRz8UC"
     },
     {
       "year": 2025,
